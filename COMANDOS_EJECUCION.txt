@@ -1,0 +1,73 @@
+================================================================================
+COMANDOS PARA EJECUTAR EL PROYECTO MARKETPLACE
+================================================================================
+
+CONFIGURACIÓN INICIAL
+================================================================================
+
+1. BACKEND (Django - Python)
+   Ubicación: carpeta "app/"
+   
+   a) Instalar dependencias:
+      pip install -r requirements.txt
+   
+   b) Aplicar migraciones:
+      python manage.py migrate
+   
+   c) Crear superusuario (opcional):
+      python manage.py createsuperuser
+   
+   d) Ejecutar servidor:
+      python manage.py runserver
+      (Se ejecutará en http://127.0.0.1:8000/)
+
+2. FRONTEND (React + Vite - JavaScript/Node)
+   Ubicación: carpeta "marketplace/"
+   
+   a) Instalar dependencias:
+      npm install
+   
+   b) Ejecutar en modo desarrollo:
+      npm run dev
+      (Se ejecutará en http://localhost:5173/)
+   
+   c) Compilar para producción:
+      npm run build
+   
+   d) Previsualizar build de producción:
+      npm run preview
+   
+   e) Verificar código (linting):
+      npm run lint
+
+================================================================================
+EJECUCIÓN SIMULTÁNEA (RECOMENDADO)
+================================================================================
+
+Para ejecutar el proyecto completo, abre dos terminales:
+
+Terminal 1 - Backend:
+cd app
+python manage.py runserver
+
+Terminal 2 - Frontend:
+cd marketplace
+npm run dev
+
+Luego accede a: http://localhost:5173/
+
+================================================================================
+OTROS COMANDOS ÚTILES
+================================================================================
+
+Backend (Django):
+- Crear aplicación: python manage.py startapp <nombre_app>
+- Crear migraciones: python manage.py makemigrations
+- Ver migraciones pendientes: python manage.py showmigrations
+- Acceder a Django Admin: http://127.0.0.1:8000/admin/
+
+Frontend (Vite):
+- Compilar con modo watch: npm run dev (ya incluido)
+- Verificar y corregir linting: eslint . --fix
+
+================================================================================
